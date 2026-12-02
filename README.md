@@ -1,5 +1,10 @@
 # MAISON OAK — Premium Furniture & Interior Design (portfolio demo)
 
+> **© 2026 Chaymae Belamkadem (CraftCode) — All rights reserved.**
+> This code is shared for portfolio viewing only. Copying, reuse, modification or redistribution is not permitted without written permission — see [LICENSE](LICENSE).
+> Live demo: https://maison-oak-craftcode.netlify.app · Portfolio: https://chaymae-bela-portfolio.netlify.app
+
+
 A static, frontend-only landing page for a fictional luxury furniture brand: *"Designed for Living. Crafted to Last."*
 Built to be shown to furniture makers, interior studios and retailers as a website proposal.
 
